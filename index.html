@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscador de Fútbol Victor Nolasco Quiroz</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <i class="fas fa-futbol"></i>
+                <span>Buscador de Fútbol</span>
+            </div>
+            <div class="nav-links">
+                <a href="#inicio" class="nav-link active"><i class="fas fa-home"></i> Inicio</a>
+                <a href="#favoritos" class="nav-link"><i class="fas fa-star"></i> Mis Favoritos</a>
+            </div>
+            <div class="student-name">
+                <i class="fas fa-user"></i> Victor Nolasco Quiroz
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Sección de Inicio -->
+        <section id="inicio" class="section active">
+            <h1 class="section-title">Inicio</h1>
+            <div class="search-container">
+                <div class="form-group">
+                    <label for="league-select"><i class="fas fa-trophy"></i> Liga</label>
+                    <select id="league-select" class="form-control">
+                        <option value="" selected disabled>-- Seleccione --</option>
+                        <option value="Premier League">Premier League (Inglaterra)</option>
+                        <option value="La Liga">La Liga (España)</option>
+                        <option value="Serie A">Serie A (Italia)</option>
+                        <option value="Bundesliga">Bundesliga (Alemania)</option>
+                        <option value="Ligue 1">Ligue 1 (Francia)</option>
+                        <option value="Liga MX">Liga MX (México)</option>
+                        <option value="MLS">MLS (EE.UU./Canadá)</option>
+                        <option value="Champions League">UEFA Champions League</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="team-search"><i class="fas fa-search"></i> Buscar Equipo</label>
+                    <div class="search-input-container">
+                        <input type="text" id="team-search" class="form-control" placeholder="Ej: Real Madrid, Barcelona...">
+                        <button id="search-btn" class="search-btn"><i class="fas fa-search"></i></button>
+                    </div>
+                </div>
+                
+                <button id="random-team-btn" class="btn random-btn">
+                    <i class="fas fa-random"></i> Equipo Aleatorio
+                </button>
+            </div>
+
+            <!-- Resultados -->
+            <div id="results-container" class="results-container">
+                <div class="welcome-message">
+                    <h2><i class="fas fa-futbol"></i> Bienvenido al Buscador de Fútbol</h2>
+                    <p>Selecciona una liga o busca un equipo para ver información detallada.</p>
+                    <p>También puedes marcar tus equipos favoritos para verlos después.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Favoritos -->
+        <section id="favoritos" class="section">
+            <h1 class="section-title">Mis Equipos Favoritos</h1>
+            <div id="favorites-container" class="favorites-container">
+                <div class="empty-favorites">
+                    <i class="far fa-star"></i>
+                    <h3>No tienes equipos favoritos aún</h3>
+                    <p>Agrega equipos a tus favoritos desde la sección de Inicio</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>Proyecto de Desarrollo Web - Buscador de Fútbol</p>
+            <p>Desarrollado por <strong>Victor Nolasco Quiroz</strong></p>
+            <div class="footer-links">
+                <a href="https://github.com/VictorNolascoQuiroz" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                <a href="https://vercel.com/victornolascoquiroz" target="_blank"><i class="fas fa-cloud"></i> Vercel</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
